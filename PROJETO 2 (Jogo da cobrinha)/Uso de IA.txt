@@ -1,0 +1,7 @@
+Uso de IA :
+
+
+1- Dificuldade para implementar a detecção facial com o modelo YuNet.
+2- Ajuda para desenvolver a lógica de colisão entre o rosto e as comidas, utilizando cv::Rect para calcular a área de interseção e evitar que pequenas sobreposições fossem consideradas como acerto.
+3- Ajuda na lógica de geração aleatória das comidas, para impedir que uma nova comida aparecesse sobre o rosto do jogador ou muito próxima da posição anterior.
+4- Dúvidas sobre como salvar e carregar o recorde em um arquivo .txt, garantindo que a maior pontuação continuasse salva mesmo após fechar o programa.

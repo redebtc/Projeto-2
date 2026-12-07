@@ -1,0 +1,5 @@
+Modelo YuNet para OpenCV 5.
+Na primeira configuracao (cmake -S . -B build ...), o CMake baixa o arquivo ONNX oficial automaticamente.
+Fonte: https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+Arquivo: face_detection_yunet_2026may.onnx
+Se o download falhar, o README mostra como obter manualmente.
